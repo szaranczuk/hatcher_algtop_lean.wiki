@@ -62,6 +62,6 @@ When you'll be ready to merge the output of your work to the main project you ha
 
 When you enter "pull requests" section, you should see a big green button. In the next window you have to pick your branch, and the master branch, so that the arrow points from your branch to the master branch. You should also provide some description of your changes. You can ask someone to look at your changes, but it is not obligatory.  
 
-If there are no conflicts you are free to merge your changes. If there are some, you have to resolve them. If you don't understand how it works, you should search for some information about it by yourself. Technically during this resolution you can break something in the main project, but your changes are completely revertible (this is true in general, unless you use --force flag in some command, which should be blocked), so no hard feelings.
+If there are no conflicts you are free to merge your changes. If there are some, you have to resolve them. If you don't understand how it works, you should search for some information about it by yourself. Technically during this resolution you can break something in the main project, but your changes are completely revertible (what is true in general, unless you use --force flag in some command, which should be blocked), so no hard feelings.
 
 
