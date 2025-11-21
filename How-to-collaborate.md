@@ -4,11 +4,19 @@
    Installing Git on Linux should be straightforward.  
    The Windows version can be downloaded from [here](https://git-scm.com/install/windows).
 
+   Git is a command line tool, and you use it via terminal. On windows, you can open terminal in some directory by clicking shift+right mouse button, and selecting "open powershell window here" option.
+
 2. **Clone the Repository**  
    Clone this repository by typing
 
 ```bash 
 git clone https://github.com/szaranczuk/hatcher_algtop_lean.git
+```
+
+This will create a directory named 'hatcher_algtop_lean', and download this repository there. You should now enter this directory by typing
+
+```bash
+cd hatcher_algtop_lean
 ```
 
 3. **Create your own branch**  
@@ -23,7 +31,7 @@ git checkout branch_name
 ``` 
 (without -b flag, as it creates new branch).
 
-4. **You can start working**
+4. **Work**
 
 Now you can start your work. Git allows you to save the current state of your project (make a commit) so you can revert to it later if needed (i.e. if you break something). In order to make a commit you have to specify which files you want to commit. You do this by typing
 ```bash 
@@ -47,7 +55,7 @@ git push origin your_branch_name
 
 To this point your work remains transparent to the main project. So you don't need to bother whether you break something if you do something.
 
-5. **Merging your work with main project**
+5. **Merge your results with main project**
 
 
 When you'll be ready to merge the output of your work to the main project you have to push your changes, and create a pull request via github website.  
